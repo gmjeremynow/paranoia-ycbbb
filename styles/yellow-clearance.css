@@ -1,0 +1,13 @@
+.ycb-read { margin: .8em 0; padding: .6em 1em; border: 0; border-left: 7px solid #e8c313; background: #16181c; color: #f4f1e2; font-size: 1.03em; }
+.ycb-read p { margin: .35em 0; }
+.ycb-note { margin: .8em 0; padding: .5em .9em; background: #1e4d33; color: #eefaf0; border-radius: 3px; }
+.ycb-note p { margin: .25em 0; }
+.ycb-read a.content-link, .ycb-note a.content-link { color: #15161a; }
+.ycb-term { padding: 1.2em 1.4em; background: #07140b; color: #62f08a; border: 10px solid #2b2e33; border-radius: 16px; font-family: "Courier New", monospace; font-weight: 700; line-height: 1.45; }
+.ycb-list { padding: 1em 1.4em; background: #f3e27a; color: #1b1b1b; border-left: 12px dotted #b9a43a; font-family: "Courier New", monospace; }
+.ycb-list h2 { color: #1b1b1b; border-bottom: 3px solid #1b1b1b; }
+.ycb-paper { padding: .8em; background: #d8c98d; color: #1b1b1b; text-align: center; }
+.ycb-paper img { border: 0; width: 100%; max-width: 760px; }
+.ycb-chat { padding: .5em .7em; background: #07140b; color: #62f08a; border: 4px solid #2b2e33; border-radius: 8px; font-family: "Courier New", monospace; }
+.ycb-chat h4 { margin: 0 0 .3em; color: #e8c313; text-transform: uppercase; }
+.ycb-noise { letter-spacing: .04em; }

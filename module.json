@@ -1,0 +1,36 @@
+{
+  "id": "paranoia-ycbbb",
+  "title": "The Yellow Clearance Black Box Blues (Paranoia)",
+  "description": "The classic four-mission adventure, converted for the Paranoia (GM Jeremy) system: the whole adventure restated for play, 13 handouts, the six pregenerated YELLOW Troubleshooters, 70 NPCs and bots, Victor-I's inventions, 11 tables, macros and ten new battle maps with walls, lights, pins and tokens. Unofficial, for personal use.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Jeremy Clifford"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "paranoia-gmj",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.1.0"
+        },
+        "manifest": "https://github.com/gmjeremynow/paranoia-gmj/releases/latest/download/system.json"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/yellow-clearance.mjs"
+  ],
+  "styles": [
+    "styles/yellow-clearance.css"
+  ],
+  "url": "https://github.com/gmjeremynow/paranoia-ycbbb",
+  "manifest": "https://github.com/gmjeremynow/paranoia-ycbbb/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/paranoia-ycbbb/releases/download/v0.1.0/paranoia-ycbbb.zip"
+}
